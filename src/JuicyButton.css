@@ -1,0 +1,52 @@
+.juicy-button {
+  position: relative;
+  display: inline-block;
+  padding: 2.8rem 6.4rem;
+  font-size: 2.6rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: white;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  filter: drop-shadow(0 20px 40px rgba(80, 40, 160, 0.45))
+          drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35));
+  transition: transform 120ms ease, filter 200ms ease;
+  font-family: inherit;
+}
+
+.juicy-button:hover {
+  filter: drop-shadow(0 28px 60px rgba(120, 60, 220, 0.6))
+          drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35));
+}
+
+.juicy-button:active {
+  transform: scale(0.985);
+}
+
+.juicy-button canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* The label is etched into the water surface by the shader. We keep the span
+   in the DOM so screen readers see the button name and so its intrinsic size
+   continues to drive the button's content box — but hide it visually. */
+.juicy-button .juicy-label {
+  position: relative;
+  z-index: 1;
+  color: transparent;
+  text-shadow: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.juicy-button:focus-visible {
+  outline: 2px solid rgba(180, 180, 255, 0.7);
+  outline-offset: 4px;
+}

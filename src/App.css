@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background:
+    radial-gradient(ellipse at 30% 10%, #2a1a4a 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 90%, #1a2040 0%, transparent 60%),
+    #050510;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  color: white;
+  overflow: hidden;
+}
+
+#root {
+  display: grid;
+  place-items: center;
+}
+
+.stage {
+  text-align: center;
+}
+
+.stage .eyebrow {
+  font-weight: 200;
+  letter-spacing: 0.3em;
+  opacity: 0.45;
+  margin-bottom: 2.5rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
